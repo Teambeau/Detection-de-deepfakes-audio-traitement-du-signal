@@ -1,0 +1,16 @@
+# Données audio
+datasets/audio/
+datasets/sample/
+datasets/processed/
+
+# Résultats générés
+results/figures/
+results/tables/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+.env
+.venv/
